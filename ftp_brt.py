@@ -9,7 +9,7 @@ print_lock = Lock()  # Prevents text from overlapping
 found_flag = False   # The "Kill Switch"
 
 # Configuration
-host = '192.168.29.174'
+host = '192.168.x.x'  # Add your Target Ip
 user = 'kali'
 port = 21
 n_threads = 30
